@@ -32,7 +32,7 @@ _**This is a guest post, with photos and accompanying text contributed by Dave S
 
 There was initially some confusion when trying to identify which beacon site Dave visited. We have determined that this was most likely Portland—Spokane #12 ([RC2502](https://www.ngs.noaa.gov/cgi-bin/ds_mark.prl?PidBox=RC2502) in the NGS database, where it is referred to only as ARLINGTON AIRPORT BEACON).
 
-According to [Arrows Across America](https://www.dreamsmithphotos.com/arrow/airmail_routes/route_31_34/32/cam_32_p_s.html#arlington), it appears that there were _two_ locations for beacon #12, the first being RC2505 and the second being RC2502 (although it is not labeled as such on the Arrows Across America website, the coordinates match the site Dave photographed).
+According to [Arrows Across America](https://web.archive.org/web/20260216033726/http://www.dreamsmithphotos.com/arrow/airmail_routes/route_31_34/32/cam_32_p_s.html#arlington), it appears that there were _two_ locations for beacon #12, the first being RC2505 and the second being RC2502 (although it is not labeled as such on the Arrows Across America website, the coordinates match the site Dave photographed).
 
 Coordinates for this beacon site are N 45.719876°, W 120.186152°.
 
