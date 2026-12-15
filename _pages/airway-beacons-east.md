@@ -1615,8 +1615,8 @@ Any item that does not have a PID is not in the NGS database but was discovered 
       <td>N</td>
       <td>N</td>
       <td></td>
-      <td>Undetermined NGS beacon/arrow</td>
-      <td></td>
+      <td>Updated NGS beacon/arrow</td>
+      <td>Beacon #48 site wasn't destroyed. It is in Dodge county, city of Chauncey, 209 jaybird springs rd 31011. The records are wrong. The land lighthouse and concrete large arrow are still fully in contact. Reported by Greg Hensley on 12/14/2026.</td>
     </tr>
     <tr>
       <td>AUGUSTA FORREST HILLS HOTEL BN</td>
